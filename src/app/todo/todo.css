@@ -1,0 +1,44 @@
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  height: 100vh;              
+  box-sizing: border-box;
+}
+
+.todo-container h1 {
+  margin-bottom: 16px;
+}
+
+.todo-list {
+  width: 100%;
+  max-width: 600px;           
+  height: 70vh;               
+  overflow-y: auto;           
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 6px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.task-checkbox {
+  margin-right: 8px;
+}
