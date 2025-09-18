@@ -6,7 +6,7 @@ import { TodoServices, Task } from './todo-services';
   selector: 'app-todo',
   standalone: false,
   templateUrl: './todo.html',
-  styleUrl: './todo.css'
+  styleUrls: ['./todo.css']
 })
 export class Todo {
   newTask: string = '';
@@ -30,5 +30,8 @@ export class Todo {
   saveTask(): void {
     this.todoService.saveTasks();
   }
- 
+
+  deleteTask(index: number) : void {
+    this.todoService.deleteTask(index);
+  }
 }
